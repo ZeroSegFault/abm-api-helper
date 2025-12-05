@@ -39,7 +39,7 @@ abm-api-helper/
 
 1. **Clone the repository:**
    ```bash
-   git clone [<repository-url>](https://github.com/${{ github.repository }})
+   git clone https://github.com/ZeroSegFault/abm-api-helper.git
    cd abm-api-helper
    ```
 
