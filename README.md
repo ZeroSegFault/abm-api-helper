@@ -44,7 +44,7 @@ abm-api-helper/
    ```
 
 2. **Create and activate a virtual environment:**
-   ```bash
+   
    # ABM API Helper
 
    This project integrates Apple Business Manager (ABM) with Jamf Pro. It fetches device purchasing metadata (order date, PO number, vendor) from ABM and updates Jamf Pro computer inventory records, so purchasing info stays accurate without manual entry.
@@ -66,7 +66,7 @@ abm-api-helper/
 
    Install dependencies:
 
-   ```bash
+   ```
    python3 -m venv .venv
    source .venv/bin/activate
    pip install -r requirements.txt
