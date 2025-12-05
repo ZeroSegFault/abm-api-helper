@@ -1,0 +1,4 @@
+requests
+authlib
+pycryptodome
+python-dotenv
